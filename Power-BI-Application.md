@@ -25,6 +25,8 @@ Creates charts, graphs, and interactive reports.
 
 🔹How Power BI works 
 
+<img width="2757" height="765" alt="Screenshot 2026-04-18 080810" src="https://github.com/user-attachments/assets/6808f606-08d1-4c8d-8478-7f4614d1ca6b" />
+
 * Connect to Data ("Get Data"): 
  Power BI connects to hundreds of supported data sources, including local files (Excel, CSV), SQL databases, and cloud-based applications like Salesforce        or Google Analytics.
 * Transform and Clean Data (Power Query): 
