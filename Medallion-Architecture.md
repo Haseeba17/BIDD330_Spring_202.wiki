@@ -47,7 +47,7 @@ Medallion Architecture is a data design pattern for better data organization. It
 It is even possible that the medallion architecture is being built on top of multiple data vendors. For example, you can have the bronze layer in three different clouds, holding data from different apps running on each cloud, build a silver layer in a specific cloud whose data transformation tools meet your needs best, and setup multiple gold layer datasets in different clouds for different reporting purposes, thus forming a multi-cloud data platform. All these setups can be fit into the medallion architecture perfectly.
 
 <img width="1625" height="780" alt="Screenshot 2026-04-26 151857" src="https://github.com/user-attachments/assets/2b3d823e-96f3-42dd-9afa-87b6b6fbf20e" />
-**Conclusion**
+Conclusion
 
 Medallion Architecture provides a clear and structured approach to managing data by organizing it into layers—Bronze, Silver, and Gold—each representing a higher level of data quality and usability. This layered design ensures that raw data is preserved while enabling progressive transformation into clean, reliable, and business-ready information. By separating data processing stages, it simplifies debugging, improves data governance, and supports multiple analytical needs, including reporting, dashboards, and machine learning.
 
